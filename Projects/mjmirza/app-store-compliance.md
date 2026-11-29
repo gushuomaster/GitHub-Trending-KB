@@ -3,16 +3,16 @@ type: github-project
 repo: "mjmirza/app-store-compliance"
 url: "https://github.com/mjmirza/app-store-compliance"
 first_seen: "2026-11-20"
-last_seen: "2026-11-28"
-trending_count: 9
+last_seen: "2026-11-29"
+trending_count: 10
 language: "Shell"
-total_stars: 7893
-forks: 596
-stars_today: 530
+total_stars: 8597
+forks: 692
+stars_today: 908
 github_rank: 12
-fetched_at: "2026-11-28T08:07:15+08:00"
-documentation_checked_at: "2026-11-28"
-stats_as_of: "2026-11-28"
+fetched_at: "2026-11-29T08:05:56+08:00"
+documentation_checked_at: "2026-11-29"
+stats_as_of: "2026-11-29"
 snapshot_status: "live"
 category: ["Mobile", "Compliance"]
 topics: ["Mobile", "Compliance", "Developer-Tools"]
@@ -26,7 +26,7 @@ app-store-compliance 是面向 iOS 与 Android 上架前检查的开放手册和
 - 用版本化 JSON 维护 Apple、Google 与 Web 规则、检测信号和修复建议；规则来源超过 60 天未核实时会提示 `Rule pack STALE`。
 - 扫描 Xcode、Android 或 Expo 项目并按严重度输出文件与行号，覆盖隐私清单、权限、Data Safety、提交命令和预权限弹窗等风险。
 - 通过 `.app-review-readiness.json` 记录演示账号、协议、商店声明等代码扫描无法证明的人工检查；`release-audit.py` 还会组合代码、商店元数据与就绪状态生成报告。
-- 2026-11-27 核对时，`data/rejection-patterns.json` v2.5.3 实含 126 条模式、`data/regulatory-deadlines.json` 实含 117 条期限；Trending 页面摘要仍写 125 个模式，正文保留这项可复核差异。
+- 2026-11-29 核对时，`data/rejection-patterns.json` v2.5.4 实含 128 条模式、`data/regulatory-deadlines.json` 实含 117 条期限，`data/detection-recipes.json` 实含 117 个配方键；当前 README 表格仍写“116 of 127”，Trending 页面摘要写 128 个模式，正文保留这项可复核差异。
 
 ## 怎么利用
 官方只读检查：克隆仓库后运行 `app-store-compliance-guard.sh "/path/to/your/app"`；脚本扫描项目并输出 `BLOCKED`、`CLEAR` 或 `NOT CHECKED`，开发者按每条 `fix.` 建议修改后再次执行。
@@ -44,7 +44,7 @@ bash ~/repositories/app-store-compliance/agent-os/hooks/app-store-compliance-gua
 准备提交 iOS、Android 或 Expo 应用的移动开发者、发布负责人和合规审查人员。
 
 ## 局限 / 注意点
-`CLEAR` 只表示代码里没有已检出的 critical 风险，不代表审核通过或法律合规；账号状态、协议、商店表单、真实后端及人工可用性仍需逐项确认。规则会变化，出现 `Rule pack STALE` 时应先更新再扫描；检测配方当前覆盖 126 个模式中的 115 个，其余商店列表与账号检查需人工完成。安装到 Agent 工具会写入 Hook/Skill，Codex 还需在 `/hooks` 明确批准。
+`CLEAR` 只表示代码里没有已检出的 critical 风险，不代表审核通过或法律合规；账号状态、协议、商店表单、真实后端及人工可用性仍需逐项确认。规则会变化，出现 `Rule pack STALE` 时应先更新再扫描；检测配方数据文件当前有 117 个配方键，但 README 表格仍写“116 of 127”，其余商店列表与账号检查需人工完成。安装到 Agent 工具会写入 Hook/Skill，Codex 还需在 `/hooks` 明确批准。
 
 ## Trending 历史
 
@@ -62,6 +62,8 @@ bash ~/repositories/app-store-compliance/agent-os/hooks/app-store-compliance-gua
 
 | 2026-11-28 | 12 | 530 | 7893 | 596 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-11-28T08:07:15+08:00） |
 
+| 2026-11-29 | 12 | 908 | 8597 | 692 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-11-29T08:05:56+08:00） |
+
 ## 相关主题
 [[Topics/Mobile|Mobile]] · [[Topics/Compliance|Compliance]] · [[Topics/Developer-Tools|Developer-Tools]]
 
@@ -78,6 +80,8 @@ bash ~/repositories/app-store-compliance/agent-os/hooks/app-store-compliance-gua
 - [[Daily/2026/11/2026-11-27|2026-11-27]]
 
 - [[Daily/2026/11/2026-11-28|2026-11-28]]
+
+- [[Daily/2026/11/2026-11-29|2026-11-29]]
 
 ## GitHub 原始链接
 https://github.com/mjmirza/app-store-compliance
@@ -108,4 +112,9 @@ https://github.com/mjmirza/app-store-compliance
 ## 官方资料复核（2026-11-28）
 - README：https://github.com/mjmirza/app-store-compliance/blob/HEAD/README.md
 - README blob SHA：`d35d62a49db3b3755ba22c53a60817e87f2452db`
+- 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+
+## 官方资料复核（2026-11-29）
+- README：https://github.com/mjmirza/app-store-compliance/blob/HEAD/README.md
+- README blob SHA：`48f71a76cdfbf820516f0304b3ceeebfe63bb5b5`
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
