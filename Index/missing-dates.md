@@ -4,7 +4,7 @@
 
 ## 本次已修复
 
-- 2026-11-29：16 项 08:05:56 实时快照、日报、项目卡链接、JSONL 与 Dashboard 已按同一次 GitHub Trending Any / Any / Today 页面采集形成候选；重新读取全部 16 个项目的当前官方 README，并按当前资料更新 last30days 的扩展来源、app-store-compliance 的 128 条模式/117 条期限/117 个检测配方键与 README 表格差异、AutoClip 的 34 套模板和 20 种字幕语言。历史 2026-09-09 至 2026-11-28 共 81 份日报仅检查，未改动。
+- 2026-11-29：16 项 08:05:56 实时快照、日报、项目卡链接、JSONL 与 Dashboard 已按同一次 GitHub Trending Any / Any / Today 页面采集并通过质量门槛；重新读取全部 16 个项目的当前官方 README，并按当前资料更新 last30days 的扩展来源、app-store-compliance 的 128 条模式/117 条期限/117 个检测配方键与 README 表格差异、AutoClip 的 34 套模板和 20 种字幕语言。本次全量复查修复日报中 `obra/superpowers` 与 `cathrynlavery/diagram-design` 关键命令被压入局限段落、`zhouxiaoka/autoclip` 五条局限被压成单行的 Markdown 结构问题；未改动榜单顺序、排名、统计或 `fetched_at`。历史 2026-09-09 至 2026-11-28 共 81 份日报仅检查，未改动；全量复查 82 份日报、1,135 条唯一 JSONL 记录和 358 张项目卡。
 
 - 2026-11-28：16 项 08:07:15 实时快照、日报、项目卡链接、JSONL 与 Dashboard 已按同一次 GitHub Trending Any / Any / Today 页面采集完成并通过质量门槛；本次全量复查修复 Dashboard 正文仍指向 2026-11-27 日报、今日项目查询仍筛选 2026-11-27 的两处滞后引用，未改动榜单顺序、排名、统计或 `fetched_at`。重新读取当天全部 16 个项目的当前官方 README，项目卡记录的 README blob SHA 均与当前版本一致；全量复查 81 份日报、1,119 条唯一 JSONL 记录和 358 张项目卡。
 
