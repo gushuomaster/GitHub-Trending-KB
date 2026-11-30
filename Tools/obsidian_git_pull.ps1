@@ -6,6 +6,8 @@
     # Once a sync succeeds and today's daily report is present locally, the remaining
     # hourly runs of the day exit immediately. -Force syncs regardless.
     [string]$DailyReportPattern = "Daily/{0:yyyy}/{0:MM}/{0:yyyy-MM-dd}.md",
+    # 云端约 14:30 推送当天的审计修正。上午已完成的一天，在这个时刻之后再放行一次同步。
+    [ValidatePattern('^\d{1,2}:\d{2}$')][string]$AfternoonPassTime = "15:30",
     [switch]$Force
 )
 
@@ -354,10 +356,26 @@ function Read-SyncStatus {
     return $null
 }
 
+function Test-DoneForNow([object]$Previous, [datetime]$Now) {
+    # 今天已完成：上次成功、且确认今天的日报已在本地。
+    # 过了下午放行时刻后，若上次成功同步开始于放行时刻之前，就再同步一次，取回审计修正。
+    if (-not $Previous -or $Previous.result -ne 'ok') { return $false }
+    if ([string]$Previous.reportDate -ne $Now.ToString('yyyy-MM-dd')) { return $false }
+    $pass = $Now.Date.Add([TimeSpan]::Parse($AfternoonPassTime))
+    if ($Now -lt $pass) { return $true }
+    try {
+        $last = if ($Previous.time -is [datetime]) { $Previous.time }
+        else { [datetime]::ParseExact([string]$Previous.time, 'yyyy-MM-dd HH:mm:ss', $null) }
+    }
+    catch { return $false }
+    return $last -ge $pass
+}
+
 function Write-SyncStatus([string]$Result, [string]$Message, [string]$LastFailureNotice) {
     try {
         $status = [ordered]@{
-            time = (Get-Date -Format 'yyyy-MM-dd HH:mm:ss')
+            # 本次运行的开始时间；下午放行判断以它为准（fetch 一定发生在它之后）。
+            time = $script:RunStarted.ToString('yyyy-MM-dd HH:mm:ss')
             result = $Result
             head = $script:LastHead
             message = $Message
@@ -391,7 +409,8 @@ function Start-ObsidianGitSync {
         [int]$DelaySeconds = $RetryDelaySeconds,
         [scriptblock]$AttemptAction,
         [scriptblock]$DelayAction,
-        [switch]$IgnoreDoneToday = $Force
+        [switch]$IgnoreDoneToday = $Force,
+        [datetime]$Now = (Get-Date)
     )
 
     if ($AttemptLimit -lt 1) { throw "AttemptLimit must be at least 1." }
@@ -410,12 +429,12 @@ function Start-ObsidianGitSync {
         }
 
         $previous = Read-SyncStatus
-        $today = Get-Date -Format 'yyyy-MM-dd'
-        if (-not $IgnoreDoneToday -and $previous -and $previous.result -eq 'ok' -and [string]$previous.reportDate -eq $today) {
-            # Today's update already landed; stay silent until tomorrow's first run.
+        if (-not $IgnoreDoneToday -and (Test-DoneForNow -Previous $previous -Now $Now)) {
+            # Today's update already landed; stay silent until the afternoon pass or tomorrow.
             return $true
         }
 
+        $script:RunStarted = $Now
         Invoke-LogRotation
         $script:BackupNotice = $null
         $script:LastHead = $null

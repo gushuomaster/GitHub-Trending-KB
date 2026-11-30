@@ -282,6 +282,30 @@ try {
     Assert-Mirrored $Expected 'Skipped run must not touch the vault'
     Assert-True (Start-ObsidianGitSync -AttemptLimit 1 -DelaySeconds 0 -DelayAction { } -IgnoreDoneToday) 'Forced sync must succeed'
     Assert-Mirrored $Audit 'Forced sync must update after the day is done'
+
+    # 8b. Afternoon pass: a day completed in the morning syncs once more after
+    # AfternoonPassTime (15:30) to pick up the audit fixes, then stays skipped.
+    $Morning = Get-Content -LiteralPath $StatusFile -Raw -Encoding UTF8 | ConvertFrom-Json
+    $Morning.time = (Get-Date).Date.AddHours(9).ToString('yyyy-MM-dd HH:mm:ss')
+    [IO.File]::WriteAllText($StatusFile, ($Morning | ConvertTo-Json), $Utf8)
+    $AuditFix = Publish-Cloud 'Daily/audit.md' "afternoon audit fix`n"
+    $BeforePass = (Get-Date).Date.AddHours(15)
+    Assert-True (Start-ObsidianGitSync -AttemptLimit 1 -DelaySeconds 0 -DelayAction { } -Now $BeforePass) 'A run before the pass must report success'
+    Assert-Mirrored $Audit 'Before the afternoon pass time a done day must stay skipped'
+    $AfterPass = (Get-Date).Date.AddHours(16)
+    Assert-True (Start-ObsidianGitSync -AttemptLimit 1 -DelaySeconds 0 -DelayAction { } -Now $AfterPass) 'The afternoon pass must succeed'
+    Assert-Mirrored $AuditFix 'After the pass time a morning-done day must sync once more'
+    $Status = Get-Content -LiteralPath $StatusFile -Raw -Encoding UTF8 | ConvertFrom-Json
+    Assert-True ($Status.reportDate -eq (Get-Date -Format 'yyyy-MM-dd')) 'The afternoon pass must keep the day marked as done'
+    Assert-True ([string]$Status.time -eq $AfterPass.ToString('yyyy-MM-dd HH:mm:ss')) 'Status time must record when the run started'
+    $null = Publish-Cloud 'Daily/audit.md' "evening edit`n"
+    Assert-True (Start-ObsidianGitSync -AttemptLimit 1 -DelaySeconds 0 -DelayAction { } -Now $AfterPass.AddHours(1)) 'A run after the pass must report success'
+    Assert-Mirrored $AuditFix 'After the afternoon pass, later runs that day must be skipped'
+    $Morning.result = 'failed'
+    [IO.File]::WriteAllText($StatusFile, ($Morning | ConvertTo-Json), $Utf8)
+    Assert-True (-not (Test-DoneForNow -Previous $Morning -Now $BeforePass)) 'A failed last run must never count as done'
+    Write-Host 'PASS: afternoon pass tests'
+
     $Status.reportDate = '2000-01-01'
     [IO.File]::WriteAllText($StatusFile, ($Status | ConvertTo-Json), $Utf8)
     $Tomorrow = Publish-Cloud 'Daily/next.md' "next day`n"

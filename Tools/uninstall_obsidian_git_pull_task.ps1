@@ -1,4 +1,4 @@
-param(
+﻿param(
     [string]$TaskName = "GitHub-Trending-KB Local Sync"
 )
 
