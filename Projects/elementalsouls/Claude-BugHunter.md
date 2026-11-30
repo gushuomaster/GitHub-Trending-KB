@@ -3,16 +3,16 @@ type: github-project
 repo: "elementalsouls/Claude-BugHunter"
 url: "https://github.com/elementalsouls/Claude-BugHunter"
 first_seen: "2026-11-16"
-last_seen: "2026-11-29"
-trending_count: 12
+last_seen: "2026-11-30"
+trending_count: 13
 language: "Python"
-total_stars: 27323
-forks: 2844
-stars_today: 1367
+total_stars: 28561
+forks: 2956
+stars_today: 1221
 github_rank: 1
-fetched_at: "2026-11-29T08:05:56+08:00"
-documentation_checked_at: "2026-11-29"
-stats_as_of: "2026-11-29"
+fetched_at: "2026-11-30T08:08:04+08:00"
+documentation_checked_at: "2026-11-30"
+stats_as_of: "2026-11-30"
 snapshot_status: "live"
 category: ["Security", "Agent Skills", "Red Team"]
 topics: ["Security", "Agent-Skills", "Red-Team"]
@@ -23,7 +23,7 @@ topics: ["Security", "Agent-Skills", "Red-Team"]
 Claude-BugHunter 是面向已授权漏洞挖掘和外部红队工作的 Agent Skills 套件，把方法论、漏洞类别知识、验证门和报告流程装入 Claude Code 等 Agent。
 
 ## 它能做什么
-- 当前 README 汇集 85 个技能、16 个斜杠命令和来自 681 份公开报告的模式，其中 433 个模式已有逐项引用与审计证据，覆盖 24 类核心漏洞。
+- 当前 README 汇集 85 个技能、16 个斜杠命令和来自 681 份公开报告的模式，其中 608 个模式已有逐项引用与审计证据，覆盖 24 类核心漏洞。
 - 用 Think、Web 应用 Hunting、企业边界与交付四层组织侦察、验证、严重度判断和证据整理。
 - 支持 Claude Code、Codex CLI、OpenCode、Hermes 与 Antigravity，并可选接入 Burp MCP。
 - 提供 engagement 文件夹脚手架、`cbh scope import`、确定性证据捕获、可选的跨任务记忆与只保存通用计数的攻击指标。
@@ -66,6 +66,8 @@ Claude-BugHunter 是面向已授权漏洞挖掘和外部红队工作的 Agent Sk
 
 | 2026-11-29 | 1 | 1367 | 27323 | 2844 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-11-29T08:05:56+08:00） |
 
+| 2026-11-30 | 1 | 1221 | 28561 | 2956 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-11-30T08:08:04+08:00） |
+
 ## 相关主题
 [[Topics/Security|Security]] · [[Topics/Agent-Skills|Agent-Skills]] · [[Topics/Red-Team|Red-Team]]
 
@@ -88,6 +90,8 @@ Claude-BugHunter 是面向已授权漏洞挖掘和外部红队工作的 Agent Sk
 - [[Daily/2026/11/2026-11-28|2026-11-28]]
 
 - [[Daily/2026/11/2026-11-29|2026-11-29]]
+
+- [[Daily/2026/11/2026-11-30|2026-11-30]]
 
 ## GitHub 原始链接
 https://github.com/elementalsouls/Claude-BugHunter
@@ -123,4 +127,9 @@ https://github.com/elementalsouls/Claude-BugHunter
 ## 官方资料复核（2026-11-29）
 - README：https://github.com/elementalsouls/Claude-BugHunter/blob/HEAD/README.md
 - README blob SHA：`ea486ccf7a43c897f2724b835cb1e2d8b6d72c97`
+- 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+
+## 官方资料复核（2026-11-30）
+- README：https://github.com/elementalsouls/Claude-BugHunter/blob/HEAD/README.md
+- README blob SHA：`57ccdf3b764bf9978e32563aaf777e946073e007`
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。

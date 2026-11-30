@@ -1,22 +1,22 @@
 ---
-forks: 2585
-fetched_at: "2026-11-29T08:05:56+08:00"
-stats_as_of: "2026-11-29"
+forks: 2682
+fetched_at: "2026-11-30T08:08:04+08:00"
+stats_as_of: "2026-11-30"
 type: github-project
 repo: "zhouxiaoka/autoclip"
 url: "https://github.com/zhouxiaoka/autoclip"
 first_seen: "2026-09-22"
-last_seen: "2026-11-29"
-trending_count: 11
+last_seen: "2026-11-30"
+trending_count: 12
 github_rank: 16
-stars_today: 513
-total_stars: 18129
+stars_today: 557
+total_stars: 18632
 language: "Python"
 category: ["AI", "Video", "Creative Tools"]
 tags: ["video-ai", "clipping", "highlights", "python", "creator-tools"]
 topics: ["Video AI", "Content Creation", "Automation"]
 status: active
-documentation_checked_at: "2026-11-29"
+documentation_checked_at: "2026-11-30"
 snapshot_status: "live"
 ---
 # zhouxiaoka/autoclip
@@ -26,8 +26,8 @@ AutoClip 是 local-first 的开源 OpusClip 替代方案，把播客、访谈、
 
 ## 它能做什么
 - 从视频链接、本地文件或 OBS、Twitch、YouTube、Kick、Discord 等直播回放完成导入、转写、内容分析和本地剪切渲染。
-- 按目标平台的画幅和时长生成最多 10 个带评分的候选片段，工作室内置 34 套模板（其中 29 套可热更新），并提供本地 ONNX 三层 3D 深度、智能重构画面、字幕和说话人跟踪。
-- 生成标题、描述、标签、封面与 ZIP 发布包，字幕翻译支持 20 种语言及 RTL 文字；也可在时间线中人工调整片段、字幕和样式。
+- 按目标平台的画幅和时长生成最多 10 个带评分的候选片段；工作室现有 36 套模板（5 套内置、31 套可热更新），其中包含 14 套 Brand-Variable、5 套本地 ONNX 三层 3D 深度和 2 套 GSAP 动效模板。
+- AI Style Cloner 可从参考短片提取字体、配色、动效与 3D 深度，在约 60 秒内生成可预览、调整和分享的 `.zip` 模板包；同时支持 20 种字幕语言及 RTL 文字。
 - 通过桌面端、CLI、MCP 与 Agent Skill 接入工作流；可使用云模型，也可组合 Ollama/LM Studio 与 Whisper/SenseVoice 保持完全离线。
 
 ## 怎么利用
@@ -72,6 +72,8 @@ autoclip outputs PROJECT_ID --export-kits
 
 | 2026-11-29 | 16 | 513 | 18129 | 2585 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-11-29T08:05:56+08:00） |
 
+| 2026-11-30 | 16 | 557 | 18632 | 2682 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-11-30T08:08:04+08:00） |
+
 ## 相关主题
 [[Topics/Video AI|Video AI]] · [[Topics/Content Creation|Content Creation]] · [[Topics/Automation|Automation]]
 
@@ -92,6 +94,8 @@ autoclip outputs PROJECT_ID --export-kits
 - [[Daily/2026/11/2026-11-28|2026-11-28]]
 
 - [[Daily/2026/11/2026-11-29|2026-11-29]]
+
+- [[Daily/2026/11/2026-11-30|2026-11-30]]
 
 ## GitHub 原始链接
 https://github.com/zhouxiaoka/autoclip
@@ -121,4 +125,9 @@ https://github.com/zhouxiaoka/autoclip
 ## 官方资料复核（2026-11-29）
 - README：https://github.com/zhouxiaoka/autoclip/blob/HEAD/README.md
 - README blob SHA：`d3815bb66f8a9be919206e6ad22d75e7c050f59b`
+- 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+
+## 官方资料复核（2026-11-30）
+- README：https://github.com/zhouxiaoka/autoclip/blob/HEAD/README.md
+- README blob SHA：`07e550401aae5caec99dbab974f29c275bac692c`
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
