@@ -129,5 +129,5 @@ https://github.com/zhouxiaoka/autoclip
 
 ## 官方资料复核（2026-11-30）
 - README：https://github.com/zhouxiaoka/autoclip/blob/HEAD/README.md
-- README blob SHA：`07e550401aae5caec99dbab974f29c275bac692c`
-- 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+- README blob SHA：`53aaa07712accf8569851c5f8a099afd64d43860`
+- 下午重新读取当前官方 README；正文记录的 36 套模板、20 种界面语言、直播回放来源、云端数据边界与未签名安装包核验方式仍与官方材料一致。本次更新可复核版本证据，保留既有详细说明与当天榜单事实。

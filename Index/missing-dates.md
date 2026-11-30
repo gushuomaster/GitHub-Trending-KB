@@ -4,7 +4,7 @@
 
 ## 本次已修复
 
-- 2026-11-30：16 项 08:08:04 实时快照、日报、项目卡链接、JSONL 与 Dashboard 已按同一次 GitHub Trending Any / Any / Today 页面采集形成候选；重新读取全部 16 个项目的当前官方 README，按当前资料将 Claude-BugHunter 的逐项引用模式更新为 608 个，将 AutoClip 更新为 36 套模板与 AI Style Cloner，并复核 app-store-compliance 的 128 条模式、117 条期限和 117 个检测配方键。历史 2026-09-09 至 2026-11-29 共 82 份日报仅检查，未改动。
+- 2026-11-30：16 项 08:08:04 实时快照、日报、项目卡链接、JSONL 与 Dashboard 已按同一次 GitHub Trending Any / Any / Today 页面采集并通过质量门槛；重新读取全部 16 个项目的当前官方 README，按当前资料将 Claude-BugHunter 的逐项引用模式更新为 608 个，将 AutoClip 更新为 36 套模板与 AI Style Cloner，并复核 app-store-compliance 的 128 条模式、117 条期限和 117 个检测配方键。下午复核修复日报中 `obra/superpowers` 与 `cathrynlavery/diagram-design` 关键命令被压入局限段落、`zhouxiaoka/autoclip` 五条局限被压成单行的 Markdown 结构问题，并将 AutoClip 项目卡的 README blob SHA 更新至下午读取的当前版本；未改动榜单顺序、排名、统计或 `fetched_at`。历史 2026-09-09 至 2026-11-29 共 82 份日报仅检查，未改动；全量复查 83 份日报、1,151 条唯一 JSONL 记录和 358 张项目卡。
 
 - 2026-11-29：16 项 08:05:56 实时快照、日报、项目卡链接、JSONL 与 Dashboard 已按同一次 GitHub Trending Any / Any / Today 页面采集并通过质量门槛；重新读取全部 16 个项目的当前官方 README，并按当前资料更新 last30days 的扩展来源、app-store-compliance 的 128 条模式/117 条期限/117 个检测配方键与 README 表格差异、AutoClip 的 34 套模板和 20 种字幕语言。本次全量复查修复日报中 `obra/superpowers` 与 `cathrynlavery/diagram-design` 关键命令被压入局限段落、`zhouxiaoka/autoclip` 五条局限被压成单行的 Markdown 结构问题；未改动榜单顺序、排名、统计或 `fetched_at`。历史 2026-09-09 至 2026-11-28 共 81 份日报仅检查，未改动；全量复查 82 份日报、1,135 条唯一 JSONL 记录和 358 张项目卡。
 
