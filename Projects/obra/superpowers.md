@@ -3,14 +3,14 @@ type: "github-project"
 repo: "obra/superpowers"
 url: "https://github.com/obra/superpowers"
 first_seen: "2026-09-09"
-last_seen: "2026-11-30"
-trending_count: 30
+last_seen: "2026-12-01"
+trending_count: 31
 language: "Shell"
-total_stars: 329874
-forks: 29389
-stars_today: 826
+total_stars: 330787
+forks: 29483
+stars_today: 911
 github_rank: 2
-fetched_at: "2026-11-30T08:08:04+08:00"
+fetched_at: "2026-12-01T08:11:31+08:00"
 category:
 - AI
 - Skills
@@ -23,8 +23,8 @@ topics:
 - AI
 - Skills
 - Developer-Tools
-stats_as_of: "2026-11-30"
-documentation_checked_at: "2026-11-30"
+stats_as_of: "2026-12-01"
+documentation_checked_at: "2026-12-01"
 snapshot_status: "live"
 ---
 
@@ -97,6 +97,8 @@ superpowers
 
 | 2026-11-30 | 2 | 826 | 329874 | 29389 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-11-30T08:08:04+08:00） |
 
+| 2026-12-01 | 2 | 911 | 330787 | 29483 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-01T08:11:31+08:00） |
+
 ## 相关主题
 [[Topics/AI|AI]] · [[Topics/Skills|Skills]] · [[Topics/Developer-Tools|Developer-Tools]]
 
@@ -141,6 +143,8 @@ superpowers
 - [[Daily/2026/11/2026-11-29|2026-11-29]]
 
 - [[Daily/2026/11/2026-11-30|2026-11-30]]
+
+- [[Daily/2026/12/2026-12-01|2026-12-01]]
 
 ## GitHub 原始链接
 https://github.com/obra/superpowers
@@ -188,6 +192,11 @@ https://github.com/obra/superpowers
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
 
 ## 官方资料复核（2026-11-30）
+- README：https://github.com/obra/superpowers/blob/HEAD/README.md
+- README blob SHA：`c5bb59fdaf17ba154e803c549cd71a73ef36c24b`
+- 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+
+## 官方资料复核（2026-12-01）
 - README：https://github.com/obra/superpowers/blob/HEAD/README.md
 - README blob SHA：`c5bb59fdaf17ba154e803c549cd71a73ef36c24b`
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。

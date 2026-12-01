@@ -3,16 +3,16 @@ type: github-project
 repo: "elementalsouls/Claude-BugHunter"
 url: "https://github.com/elementalsouls/Claude-BugHunter"
 first_seen: "2026-11-16"
-last_seen: "2026-11-30"
-trending_count: 13
+last_seen: "2026-12-01"
+trending_count: 14
 language: "Python"
-total_stars: 28561
-forks: 2956
-stars_today: 1221
+total_stars: 30149
+forks: 3066
+stars_today: 1516
 github_rank: 1
-fetched_at: "2026-11-30T08:08:04+08:00"
-documentation_checked_at: "2026-11-30"
-stats_as_of: "2026-11-30"
+fetched_at: "2026-12-01T08:11:31+08:00"
+documentation_checked_at: "2026-12-01"
+stats_as_of: "2026-12-01"
 snapshot_status: "live"
 category: ["Security", "Agent Skills", "Red Team"]
 topics: ["Security", "Agent-Skills", "Red-Team"]
@@ -68,6 +68,8 @@ Claude-BugHunter 是面向已授权漏洞挖掘和外部红队工作的 Agent Sk
 
 | 2026-11-30 | 1 | 1221 | 28561 | 2956 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-11-30T08:08:04+08:00） |
 
+| 2026-12-01 | 1 | 1516 | 30149 | 3066 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-01T08:11:31+08:00） |
+
 ## 相关主题
 [[Topics/Security|Security]] · [[Topics/Agent-Skills|Agent-Skills]] · [[Topics/Red-Team|Red-Team]]
 
@@ -92,6 +94,8 @@ Claude-BugHunter 是面向已授权漏洞挖掘和外部红队工作的 Agent Sk
 - [[Daily/2026/11/2026-11-29|2026-11-29]]
 
 - [[Daily/2026/11/2026-11-30|2026-11-30]]
+
+- [[Daily/2026/12/2026-12-01|2026-12-01]]
 
 ## GitHub 原始链接
 https://github.com/elementalsouls/Claude-BugHunter
@@ -130,6 +134,11 @@ https://github.com/elementalsouls/Claude-BugHunter
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
 
 ## 官方资料复核（2026-11-30）
+- README：https://github.com/elementalsouls/Claude-BugHunter/blob/HEAD/README.md
+- README blob SHA：`57ccdf3b764bf9978e32563aaf777e946073e007`
+- 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+
+## 官方资料复核（2026-12-01）
 - README：https://github.com/elementalsouls/Claude-BugHunter/blob/HEAD/README.md
 - README blob SHA：`57ccdf3b764bf9978e32563aaf777e946073e007`
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。

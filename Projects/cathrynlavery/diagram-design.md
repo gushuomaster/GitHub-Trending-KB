@@ -3,14 +3,14 @@ type: github-project
 repo: cathrynlavery/diagram-design
 url: https://github.com/cathrynlavery/diagram-design
 first_seen: "2026-09-09"
-last_seen: "2026-11-30"
-trending_count: 22
+last_seen: "2026-12-01"
+trending_count: 23
 language: "HTML"
-total_stars: 75471
-forks: 5187
-stars_today: 530
+total_stars: 76200
+forks: 5270
+stars_today: 683
 github_rank: 9
-fetched_at: "2026-11-30T08:08:04+08:00"
+fetched_at: "2026-12-01T08:11:31+08:00"
 category:
 - AI
 - Developer-Tools
@@ -20,8 +20,8 @@ tags:
 topics:
 - AI
 - Developer-Tools
-documentation_checked_at: "2026-11-30"
-stats_as_of: "2026-11-30"
+documentation_checked_at: "2026-12-01"
+stats_as_of: "2026-12-01"
 snapshot_status: "live"
 ---
 
@@ -36,6 +36,8 @@ snapshot_status: "live"
 - 提供架构、流程、时序、状态、ER、Sankey、甘特和 Git graph 等 52 种图型（核对日 README），并可按品牌定制。
 - 每种图型提供浅色、深色和完整编辑风格的静态变体。
 - 可重绘 Mermaid、draw.io 或 Excalidraw，并按尺寸和细节要求输出。
+- 用可复用 GitHub Action 在 push / pull request 时运行 `self_check.py` 与 `verify_geometry.py`，把重叠和几何问题标注到具体文件行。
+- 通过本地 stdio MCP 对现有 HTML 图执行检查、预览，以及 SVG、PNG 或 PDF 导出。
 
 ## 怎么利用
 输入组件、连接、事件顺序与品牌参考，Agent 选择合适图型并生成自包含 HTML＋SVG；在浏览器检查关系和标注后嵌入文档。
@@ -47,7 +49,7 @@ snapshot_status: "live"
 编写系统设计、技术文章、产品方案或演示材料，需要可定制专业图形的工程师与作者。
 
 ## 局限 / 注意点
-图中事实仍取决于输入信息，生成后必须人工核对；它是设计 Skill，不是完整 GUI 绘图软件。
+图中事实仍取决于输入信息，生成后必须人工核对；它是设计 Skill，不是完整 GUI 绘图软件。CI 检查要求 Python 3.9+；MCP 的 `render` 及 PNG/PDF 导出还需 Playwright 和 Chromium，渲染含 Google Fonts 的图时会访问字体样式表。
 
 ## 关键命令
 ```text
@@ -86,6 +88,8 @@ codex plugin add diagram-design@diagram-design
 
 | 2026-11-30 | 9 | 530 | 75471 | 5187 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-11-30T08:08:04+08:00） |
 
+| 2026-12-01 | 9 | 683 | 76200 | 5270 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-01T08:11:31+08:00） |
+
 ## 相关主题
 [[Topics/AI|AI]] · [[Topics/Developer-Tools|Developer-Tools]]
 
@@ -119,6 +123,8 @@ codex plugin add diagram-design@diagram-design
 - [[Daily/2026/11/2026-11-29|2026-11-29]]
 
 - [[Daily/2026/11/2026-11-30|2026-11-30]]
+
+- [[Daily/2026/12/2026-12-01|2026-12-01]]
 
 ## GitHub 原始链接
 https://github.com/cathrynlavery/diagram-design
@@ -156,3 +162,8 @@ https://github.com/cathrynlavery/diagram-design
 - README：https://github.com/cathrynlavery/diagram-design/blob/HEAD/README.md
 - README blob SHA：`887ac6e6fa0c7874b203a917d012f9a4df867331`
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+
+## 官方资料复核（2026-12-01）
+- README：https://github.com/cathrynlavery/diagram-design/blob/HEAD/README.md
+- README blob SHA：`517557614e36d46bba9d8ea9739b6f70d11e950e`
+- 重新读取当前官方 README；补充可复用 CI 几何检查和本地 MCP 检查/渲染/导出能力，并写明 Python、Playwright、Chromium 与字体网络边界；保留既有详细说明。

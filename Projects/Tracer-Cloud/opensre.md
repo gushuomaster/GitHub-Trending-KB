@@ -3,16 +3,16 @@ type: github-project
 repo: "Tracer-Cloud/opensre"
 url: "https://github.com/Tracer-Cloud/opensre"
 first_seen: "2026-11-20"
-last_seen: "2026-11-30"
-trending_count: 11
+last_seen: "2026-12-01"
+trending_count: 12
 language: "Python"
-total_stars: 16706
-forks: 2273
-stars_today: 309
+total_stars: 17014
+forks: 2320
+stars_today: 320
 github_rank: 13
-fetched_at: "2026-11-30T08:08:04+08:00"
-documentation_checked_at: "2026-11-30"
-stats_as_of: "2026-11-30"
+fetched_at: "2026-12-01T08:11:31+08:00"
+documentation_checked_at: "2026-12-01"
+stats_as_of: "2026-12-01"
 snapshot_status: "live"
 category: ["DevOps", "CI-CD"]
 topics: ["DevOps", "CI-CD", "AI-Agent"]
@@ -71,6 +71,8 @@ opensre ask "why is checkout-api slow?"
 
 | 2026-11-30 | 13 | 309 | 16706 | 2273 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-11-30T08:08:04+08:00） |
 
+| 2026-12-01 | 13 | 320 | 17014 | 2320 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-01T08:11:31+08:00） |
+
 ## 相关主题
 [[Topics/DevOps|DevOps]] · [[Topics/CI-CD|CI-CD]] · [[Topics/AI-Agent|AI-Agent]]
 
@@ -91,6 +93,8 @@ opensre ask "why is checkout-api slow?"
 - [[Daily/2026/11/2026-11-29|2026-11-29]]
 
 - [[Daily/2026/11/2026-11-30|2026-11-30]]
+
+- [[Daily/2026/12/2026-12-01|2026-12-01]]
 
 ## GitHub 原始链接
 https://github.com/Tracer-Cloud/opensre
@@ -124,6 +128,11 @@ https://github.com/Tracer-Cloud/opensre
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
 
 ## 官方资料复核（2026-11-30）
+- README：https://github.com/Tracer-Cloud/opensre/blob/HEAD/README.md
+- README blob SHA：`28e036d1d7eafa9412eca60ff92ae776e88e38b2`
+- 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+
+## 官方资料复核（2026-12-01）
 - README：https://github.com/Tracer-Cloud/opensre/blob/HEAD/README.md
 - README blob SHA：`28e036d1d7eafa9412eca60ff92ae776e88e38b2`
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。

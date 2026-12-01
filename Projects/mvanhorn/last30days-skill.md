@@ -3,16 +3,16 @@ type: github-project
 repo: "mvanhorn/last30days-skill"
 url: "https://github.com/mvanhorn/last30days-skill"
 first_seen: "2026-11-17"
-last_seen: "2026-11-30"
-trending_count: 14
+last_seen: "2026-12-01"
+trending_count: 15
 language: "Python"
-total_stars: 77464
-forks: 6959
-stars_today: 552
+total_stars: 78211
+forks: 7034
+stars_today: 763
 github_rank: 10
-fetched_at: "2026-11-30T08:08:04+08:00"
-documentation_checked_at: "2026-11-30"
-stats_as_of: "2026-11-30"
+fetched_at: "2026-12-01T08:11:31+08:00"
+documentation_checked_at: "2026-12-01"
+stats_as_of: "2026-12-01"
 snapshot_status: "live"
 category: ["Agent Skills", "Research", "Social Search"]
 topics: ["Agent-Skills", "Research", "Social-Media"]
@@ -26,7 +26,7 @@ topics: ["Agent-Skills", "Research", "Social-Media"]
 - 并行搜索 Reddit、X、YouTube、TikTok、Instagram、Pinterest、小红书、掘金、V2EX、DEV Community、Hacker News、Polymarket、GitHub、arXiv、Techmeme、Trustpilot、Amazon、DripStack、本地语料与网页；公司主题还可加入近期美国专利申请、招聘页和 Yahoo Finance 市场表现。
 - 按点赞、投票、评论、观看量和真实资金赔率等人群信号排序，再由 Agent 综合结论并保留可回看的引用。
 - 支持无主题 discovery：扫描 Reddit、Hacker News、Digg 与已授权的 X，产出 5–10 个按增长速度排序的候选主题、动量标签和可继续研究的命令。
-- 把完成的简报保存到本地研究库，可生成 HTML 索引与 Atom feed，也可输出带版本契约的 JSON 供 Agent 或自动化消费。
+- 把完成的简报保存到本地研究库，可生成 HTML 索引与 Atom feed，也可输出带版本契约的 JSON；Claude Code 插件还可在每轮结束后用 Stop hook 仅对已完成简报做本地副本。
 - 支持 Claude Code 插件和 Agent Skills 安装；Reddit、HN、Polymarket、GitHub 以及部分公司与市场来源可零配置使用，其他来源可逐步补充密钥、CLI 或登录会话。
 
 ## 怎么利用
@@ -44,7 +44,7 @@ npx skills add mvanhorn/last30days-skill -g
 需要快速了解人物、公司、产品或技术话题近期社区讨论的研究、销售和产品人员。
 
 ## 局限 / 注意点
-TikTok/Instagram 的无 Key 回退依赖本机 `yt-dlp`，结果更少且没有评论；X、LinkedIn、Meta Ads、Telegram 等来源仍可能需要 API Key、浏览器会话或明确的频道配置，并受配额、登录、平台条款和索引覆盖影响。若配置推理提供方，主题与检索片段会发送给该提供方做重排；未配置时使用本地评分。互动量不等同于事实，摘要仍需回看原始来源；研究库发布是显式 opt-in，公开前需检查内容、隐私与引用。
+TikTok/Instagram 的无 Key 回退依赖本机 `yt-dlp`，结果更少且没有评论；X、LinkedIn、Meta Ads、Telegram 等来源仍可能需要 API Key、浏览器会话或明确的频道配置，并受配额、登录、平台条款和索引覆盖影响。若配置推理提供方，主题与检索片段会发送给该提供方做重排；未配置时使用本地评分。互动量不等同于事实，摘要仍需回看原始来源；研究库发布是显式 opt-in，公开前需检查内容、隐私与引用；Stop hook 默认只写本机 `LAST30DAYS_MEMORY_DIR`，可用 `LAST30DAYS_AUTO_CAPTURE=off` 关闭，其他宿主需显式安装 hook。
 
 ## Trending 历史
 
@@ -68,6 +68,8 @@ TikTok/Instagram 的无 Key 回退依赖本机 `yt-dlp`，结果更少且没有�
 | 2026-11-29 | 10 | 513 | 76859 | 6869 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-11-29T08:05:56+08:00） |
 
 | 2026-11-30 | 10 | 552 | 77464 | 6959 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-11-30T08:08:04+08:00） |
+
+| 2026-12-01 | 10 | 763 | 78211 | 7034 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-01T08:11:31+08:00） |
 
 ## 相关主题
 [[Topics/Agent-Skills|Agent-Skills]] · [[Topics/Research|Research]] · [[Topics/Social-Media|Social-Media]]
@@ -95,6 +97,8 @@ TikTok/Instagram 的无 Key 回退依赖本机 `yt-dlp`，结果更少且没有�
 - [[Daily/2026/11/2026-11-29|2026-11-29]]
 
 - [[Daily/2026/11/2026-11-30|2026-11-30]]
+
+- [[Daily/2026/12/2026-12-01|2026-12-01]]
 
 ## GitHub 原始链接
 https://github.com/mvanhorn/last30days-skill
@@ -147,3 +151,8 @@ https://github.com/mvanhorn/last30days-skill
 - README：https://github.com/mvanhorn/last30days-skill/blob/HEAD/README.md
 - README blob SHA：`5eb0da9b1e8c6c39c753f4d2cfa0c73eaeee511d`
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+
+## 官方资料复核（2026-12-01）
+- README：https://github.com/mvanhorn/last30days-skill/blob/HEAD/README.md
+- README blob SHA：`b70a362403f9653a8c8d760a54b35b413f5048dd`
+- 重新读取当前官方 README；补充 Claude Code Stop hook 的本地简报捕获、关闭开关和其他宿主需显式安装 hook 的边界。

@@ -3,16 +3,16 @@ type: github-project
 repo: "firecrawl/firecrawl"
 url: "https://github.com/firecrawl/firecrawl"
 first_seen: "2026-11-20"
-last_seen: "2026-11-30"
-trending_count: 11
+last_seen: "2026-12-01"
+trending_count: 12
 language: "TypeScript"
-total_stars: 212954
-forks: 11312
-stars_today: 655
+total_stars: 213752
+forks: 11371
+stars_today: 794
 github_rank: 6
-fetched_at: "2026-11-30T08:08:04+08:00"
-documentation_checked_at: "2026-11-30"
-stats_as_of: "2026-11-30"
+fetched_at: "2026-12-01T08:11:31+08:00"
+documentation_checked_at: "2026-12-01"
+stats_as_of: "2026-12-01"
 snapshot_status: "live"
 category: ["Web-Scraping", "AI"]
 topics: ["Web-Scraping", "AI", "Developer-Tools"]
@@ -24,7 +24,7 @@ Firecrawl 把网页搜索、抓取、站点爬取和结构化提取转换为适�
 
 ## 它能做什么
 - Firecrawl Local 可在单机抓取、爬取、映射并作为 MCP/API 服务。
-- Cloud 提供 Search、Interact、Agent、Monitor 与 550+ 数据提供方。
+- Cloud 在本地抓取能力上增加 Search、Interact、Agent 与 Alexandria；Alexandria 让 Agent 直接调用公司申报、法院意见、研究论文等来源型数据提供方。
 - 完整自托管版用队列、Worker、PostgreSQL 和浏览器服务扩展。
 
 ## 怎么利用
@@ -65,6 +65,8 @@ Local 默认在单页本地失败时回退到 Cloud，需设 `FIRECRAWL_CLOUD=of
 
 | 2026-11-30 | 6 | 655 | 212954 | 11312 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-11-30T08:08:04+08:00） |
 
+| 2026-12-01 | 6 | 794 | 213752 | 11371 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-01T08:11:31+08:00） |
+
 ## 相关主题
 [[Topics/Web-Scraping|Web-Scraping]] · [[Topics/AI|AI]] · [[Topics/Developer-Tools|Developer-Tools]]
 
@@ -85,6 +87,8 @@ Local 默认在单页本地失败时回退到 Cloud，需设 `FIRECRAWL_CLOUD=of
 - [[Daily/2026/11/2026-11-29|2026-11-29]]
 
 - [[Daily/2026/11/2026-11-30|2026-11-30]]
+
+- [[Daily/2026/12/2026-12-01|2026-12-01]]
 
 ## GitHub 原始链接
 https://github.com/firecrawl/firecrawl
@@ -115,3 +119,8 @@ https://github.com/firecrawl/firecrawl
 - README：https://github.com/firecrawl/firecrawl/blob/HEAD/README.md
 - README blob SHA：`eaecfed6c8a76b16b4e8bcd5d499a473ece1cb11`
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+
+## 官方资料复核（2026-12-01）
+- README：https://github.com/firecrawl/firecrawl/blob/HEAD/README.md
+- README blob SHA：`fbf0dbe521fa0fb14fe36277224f146efd33f5b6`
+- 重新读取当前官方 README；移除已不再由当前 README 声明的 Alexandria 数量，改为来源型数据提供方能力，并保持 Local、Cloud 与完整自托管边界。

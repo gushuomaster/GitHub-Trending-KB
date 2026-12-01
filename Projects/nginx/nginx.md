@@ -3,16 +3,16 @@ type: github-project
 repo: "nginx/nginx"
 url: "https://github.com/nginx/nginx"
 first_seen: "2026-11-20"
-last_seen: "2026-11-30"
-trending_count: 11
+last_seen: "2026-12-01"
+trending_count: 12
 language: "C"
-total_stars: 33870
-forks: 8591
-stars_today: 94
+total_stars: 34013
+forks: 8645
+stars_today: 143
 github_rank: 7
-fetched_at: "2026-11-30T08:08:04+08:00"
-documentation_checked_at: "2026-11-30"
-stats_as_of: "2026-11-30"
+fetched_at: "2026-12-01T08:11:31+08:00"
+documentation_checked_at: "2026-12-01"
+stats_as_of: "2026-12-01"
 snapshot_status: "live"
 category: ["Web-Server", "Networking"]
 topics: ["Web-Server", "Networking", "Infrastructure"]
@@ -65,6 +65,8 @@ nginx -s reload
 
 | 2026-11-30 | 7 | 94 | 33870 | 8591 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-11-30T08:08:04+08:00） |
 
+| 2026-12-01 | 7 | 143 | 34013 | 8645 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-01T08:11:31+08:00） |
+
 ## 相关主题
 [[Topics/Web-Server|Web-Server]] · [[Topics/Networking|Networking]] · [[Topics/Infrastructure|Infrastructure]]
 
@@ -85,6 +87,8 @@ nginx -s reload
 - [[Daily/2026/11/2026-11-29|2026-11-29]]
 
 - [[Daily/2026/11/2026-11-30|2026-11-30]]
+
+- [[Daily/2026/12/2026-12-01|2026-12-01]]
 
 ## GitHub 原始链接
 https://github.com/nginx/nginx
@@ -112,6 +116,11 @@ https://github.com/nginx/nginx
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
 
 ## 官方资料复核（2026-11-30）
+- README：https://github.com/nginx/nginx/blob/HEAD/README.md
+- README blob SHA：`d6761842c97dc151ae951f86e9738e0300f9db05`
+- 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+
+## 官方资料复核（2026-12-01）
 - README：https://github.com/nginx/nginx/blob/HEAD/README.md
 - README blob SHA：`d6761842c97dc151ae951f86e9738e0300f9db05`
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
