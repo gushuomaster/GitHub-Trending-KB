@@ -3,16 +3,16 @@ type: github-project
 repo: "toeverything/AFFiNE"
 url: "https://github.com/toeverything/AFFiNE"
 first_seen: "2026-11-20"
-last_seen: "2026-12-01"
-trending_count: 12
+last_seen: "2026-12-02"
+trending_count: 13
 language: "TypeScript"
-total_stars: 80835
-forks: 6042
-stars_today: 535
+total_stars: 81291
+forks: 6108
+stars_today: 485
 github_rank: 14
-fetched_at: "2026-12-01T08:11:31+08:00"
-documentation_checked_at: "2026-12-01"
-stats_as_of: "2026-12-01"
+fetched_at: "2026-12-02T08:05:46+08:00"
+documentation_checked_at: "2026-12-02"
+stats_as_of: "2026-12-02"
 snapshot_status: "live"
 category: ["Knowledge-Base", "Collaboration"]
 topics: ["Knowledge-Base", "Collaboration", "Local-First"]
@@ -64,6 +64,8 @@ AFFiNE 是 local-first 的开源知识库与协作画布，把文档、白板、
 
 | 2026-12-01 | 14 | 535 | 80835 | 6042 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-01T08:11:31+08:00） |
 
+| 2026-12-02 | 14 | 485 | 81291 | 6108 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-02T08:05:46+08:00） |
+
 ## 相关主题
 [[Topics/Knowledge-Base|Knowledge-Base]] · [[Topics/Collaboration|Collaboration]] · [[Topics/Local-First|Local-First]]
 
@@ -87,6 +89,8 @@ AFFiNE 是 local-first 的开源知识库与协作画布，把文档、白板、
 
 - [[Daily/2026/12/2026-12-01|2026-12-01]]
 
+- [[Daily/2026/12/2026-12-02|2026-12-02]]
+
 ## GitHub 原始链接
 https://github.com/toeverything/AFFiNE
 
@@ -101,6 +105,7 @@ https://github.com/toeverything/AFFiNE
 - 资料核对（2026-11-26）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`0c01921409b8f52cbb52a0d088227e4456553925`。
 - 资料核对（2026-11-27）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`0c01921409b8f52cbb52a0d088227e4456553925`。
 
+- 资料核对（2026-12-02）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`344eeb3bf37bb7fca42ef1fc6cda1ec993e8aac1`。
 
 ## 官方资料复核（2026-11-28）
 - README：https://github.com/toeverything/AFFiNE/blob/HEAD/README.md

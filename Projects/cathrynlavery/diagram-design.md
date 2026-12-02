@@ -3,14 +3,14 @@ type: github-project
 repo: cathrynlavery/diagram-design
 url: https://github.com/cathrynlavery/diagram-design
 first_seen: "2026-09-09"
-last_seen: "2026-12-01"
-trending_count: 23
+last_seen: "2026-12-02"
+trending_count: 24
 language: "HTML"
-total_stars: 76200
-forks: 5270
-stars_today: 683
+total_stars: 77149
+forks: 5383
+stars_today: 897
 github_rank: 9
-fetched_at: "2026-12-01T08:11:31+08:00"
+fetched_at: "2026-12-02T08:05:46+08:00"
 category:
 - AI
 - Developer-Tools
@@ -20,8 +20,8 @@ tags:
 topics:
 - AI
 - Developer-Tools
-documentation_checked_at: "2026-12-01"
-stats_as_of: "2026-12-01"
+documentation_checked_at: "2026-12-02"
+stats_as_of: "2026-12-02"
 snapshot_status: "live"
 ---
 
@@ -33,7 +33,7 @@ snapshot_status: "live"
 让 Coding Agent 把系统关系、流程和数据结构绘成可直接打开的 HTML＋SVG 图，并按品牌样式控制版式。
 
 ## 它能做什么
-- 提供架构、流程、时序、状态、ER、Sankey、甘特和 Git graph 等 52 种图型（核对日 README），并可按品牌定制。
+- 提供架构、流程、时序、状态、ER、Sankey、甘特和 Git graph 等 54 种图型（核对日 README），并可按品牌定制。
 - 每种图型提供浅色、深色和完整编辑风格的静态变体。
 - 可重绘 Mermaid、draw.io 或 Excalidraw，并按尺寸和细节要求输出。
 - 用可复用 GitHub Action 在 push / pull request 时运行 `self_check.py` 与 `verify_geometry.py`，把重叠和几何问题标注到具体文件行。
@@ -90,6 +90,8 @@ codex plugin add diagram-design@diagram-design
 
 | 2026-12-01 | 9 | 683 | 76200 | 5270 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-01T08:11:31+08:00） |
 
+| 2026-12-02 | 9 | 897 | 77149 | 5383 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-02T08:05:46+08:00） |
+
 ## 相关主题
 [[Topics/AI|AI]] · [[Topics/Developer-Tools|Developer-Tools]]
 
@@ -126,6 +128,8 @@ codex plugin add diagram-design@diagram-design
 
 - [[Daily/2026/12/2026-12-01|2026-12-01]]
 
+- [[Daily/2026/12/2026-12-02|2026-12-02]]
+
 ## GitHub 原始链接
 https://github.com/cathrynlavery/diagram-design
 
@@ -141,12 +145,13 @@ https://github.com/cathrynlavery/diagram-design
 
 ## 最近变化
 - 资料核对（2026-11-21）：重新读取当前官方 README；README blob SHA：`0095129f4a907e05558f18276d8f11cd70076dba`。
-- 资料核对（2026-11-23）：README 已扩展为 52 种图型并加入 Git graph（分支、合并与发布标签）；README blob SHA：`a915c06e10a6be5f1ef6c3c9ec833bb6c014b3ee`。
+- 资料核对（2026-11-23）：README 已扩展为 54 种图型并加入 Git graph（分支、合并与发布标签）；README blob SHA：`a915c06e10a6be5f1ef6c3c9ec833bb6c014b3ee`。
 - 资料核对（2026-11-24）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`8053dd152bfa075e9bd0e9866232609578c68d15`。
 - 资料核对（2026-11-25）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`887ac6e6fa0c7874b203a917d012f9a4df867331`。
 - 资料核对（2026-11-26）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`887ac6e6fa0c7874b203a917d012f9a4df867331`。
 - 资料核对（2026-11-27）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`887ac6e6fa0c7874b203a917d012f9a4df867331`。
 
+- 资料核对（2026-12-02）：官方 README 从 52 扩展到 54 种图型，新增 packet structure 与 procedure chart；现有 CI、MCP、渲染依赖和人工核对边界不变。README blob SHA：`38e482f8d0d22d3066a5f10ad632ef33536ef5af`。
 
 ## 官方资料复核（2026-11-28）
 - README：https://github.com/cathrynlavery/diagram-design/blob/HEAD/README.md

@@ -3,16 +3,16 @@ type: github-project
 repo: "firecrawl/firecrawl"
 url: "https://github.com/firecrawl/firecrawl"
 first_seen: "2026-11-20"
-last_seen: "2026-12-01"
-trending_count: 12
+last_seen: "2026-12-02"
+trending_count: 13
 language: "TypeScript"
-total_stars: 213752
-forks: 11371
-stars_today: 794
+total_stars: 214512
+forks: 11431
+stars_today: 814
 github_rank: 6
-fetched_at: "2026-12-01T08:11:31+08:00"
-documentation_checked_at: "2026-12-01"
-stats_as_of: "2026-12-01"
+fetched_at: "2026-12-02T08:05:46+08:00"
+documentation_checked_at: "2026-12-02"
+stats_as_of: "2026-12-02"
 snapshot_status: "live"
 category: ["Web-Scraping", "AI"]
 topics: ["Web-Scraping", "AI", "Developer-Tools"]
@@ -67,6 +67,8 @@ Local 默认在单页本地失败时回退到 Cloud，需设 `FIRECRAWL_CLOUD=of
 
 | 2026-12-01 | 6 | 794 | 213752 | 11371 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-01T08:11:31+08:00） |
 
+| 2026-12-02 | 6 | 814 | 214512 | 11431 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-02T08:05:46+08:00） |
+
 ## 相关主题
 [[Topics/Web-Scraping|Web-Scraping]] · [[Topics/AI|AI]] · [[Topics/Developer-Tools|Developer-Tools]]
 
@@ -90,6 +92,8 @@ Local 默认在单页本地失败时回退到 Cloud，需设 `FIRECRAWL_CLOUD=of
 
 - [[Daily/2026/12/2026-12-01|2026-12-01]]
 
+- [[Daily/2026/12/2026-12-02|2026-12-02]]
+
 ## GitHub 原始链接
 https://github.com/firecrawl/firecrawl
 
@@ -104,6 +108,7 @@ https://github.com/firecrawl/firecrawl
 - 资料核对（2026-11-26）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`eaecfed6c8a76b16b4e8bcd5d499a473ece1cb11`。
 - 资料核对（2026-11-27）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`eaecfed6c8a76b16b4e8bcd5d499a473ece1cb11`。
 
+- 资料核对（2026-12-02）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`fbf0dbe521fa0fb14fe36277224f146efd33f5b6`。
 
 ## 官方资料复核（2026-11-28）
 - README：https://github.com/firecrawl/firecrawl/blob/HEAD/README.md

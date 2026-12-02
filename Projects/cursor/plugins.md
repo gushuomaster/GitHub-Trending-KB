@@ -1,18 +1,18 @@
 ---
-stats_as_of: "2026-12-01"
-documentation_checked_at: "2026-12-01"
-fetched_at: "2026-12-01T08:11:31+08:00"
+stats_as_of: "2026-12-02"
+documentation_checked_at: "2026-12-02"
+fetched_at: "2026-12-02T08:05:46+08:00"
 type: github-project
 repo: "cursor/plugins"
 url: "https://github.com/cursor/plugins"
 first_seen: "2026-10-02"
-last_seen: "2026-12-01"
-trending_count: 18
+last_seen: "2026-12-02"
+trending_count: 19
 github_rank: 5
 language: "TypeScript"
-total_stars: 20621
-forks: 2428
-stars_today: 247
+total_stars: 20845
+forks: 2478
+stars_today: 228
 category: ["AI", "Developer-Tools", "Plugins"]
 tags: ["cursor", "plugins", "skills", "mcp"]
 topics: ["AI", "Developer-Tools", "Skills"]
@@ -27,7 +27,7 @@ Cursor 官方插件集合与市场清单，用统一 manifest 打包 Skills、Ru
 - 在根级 `.cursor-plugin/marketplace.json` 集中登记市场内的插件。
 - 每个插件通过自己的 `.cursor-plugin/plugin.json` 描述名称、版本和组成。
 - 允许插件携带 Skills、Rules、`mcp.json`、README、变更记录和许可证。
-- 提供 create-plugin、cursor-sdk、orchestrate、teaching、continual-learning、thermos、Origin Apps、GitHub、Google Drive 与 Playwright 等插件条目。
+- 提供 create-plugin、cursor-sdk、orchestrate、teaching、continual-learning、thermos、Origin Apps、GitHub、Google Drive 与 Playwright 等插件条目；当前目录还新增 Reddit、lemlist，并把 Xero 集成收窄为读取发票、联系人、付款、银行交易和财务报表。
 
 当前目录还收录大量第三方业务集成；其中部分插件可修改广告、财务、消息、订单或设备状态，使用前必须逐项确认账号权限和变更预览。
 
@@ -76,6 +76,8 @@ Cursor 官方插件集合与市场清单，用统一 manifest 打包 Skills、Ru
 
 | 2026-12-01 | 5 | 247 | 20621 | 2428 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-01T08:11:31+08:00） |
 
+| 2026-12-02 | 5 | 228 | 20845 | 2478 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-02T08:05:46+08:00） |
+
 ## 相关主题
 [[Topics/AI|AI]] · [[Topics/Developer-Tools|Developer-Tools]] · [[Topics/Skills|Skills]]
 
@@ -110,6 +112,8 @@ Cursor 官方插件集合与市场清单，用统一 manifest 打包 Skills、Ru
 
 - [[Daily/2026/12/2026-12-01|2026-12-01]]
 
+- [[Daily/2026/12/2026-12-02|2026-12-02]]
+
 ## GitHub 原始链接
 https://github.com/cursor/plugins
 
@@ -141,6 +145,7 @@ https://github.com/cursor/plugins
 - 资料核对（2026-11-26）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`c36b556df55731603d5b7ae31b08a65974bf55f0`。
 - 资料核对（2026-11-27）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`8447d807c64f80e90c39a68dbb12e0489dc43b86`。
 
+- 资料核对（2026-12-02）：官方目录新增 Reddit 与 lemlist，并收窄 Xero 条目的声明能力；正文继续强调逐插件审查账号、网络和写入权限。README blob SHA：`6ba8efc23fa875b9a4f7c580fda7018d4107dabf`。
 
 ## 官方资料复核（2026-11-28）
 - README：https://github.com/cursor/plugins/blob/HEAD/README.md
