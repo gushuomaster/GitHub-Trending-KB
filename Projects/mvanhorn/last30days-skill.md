@@ -3,16 +3,16 @@ type: github-project
 repo: "mvanhorn/last30days-skill"
 url: "https://github.com/mvanhorn/last30days-skill"
 first_seen: "2026-11-17"
-last_seen: "2026-12-02"
-trending_count: 16
+last_seen: "2026-12-03"
+trending_count: 17
 language: "Python"
-total_stars: 78920
-forks: 7146
-stars_today: 757
+total_stars: 79565
+forks: 7268
+stars_today: 693
 github_rank: 10
-fetched_at: "2026-12-02T08:05:46+08:00"
-documentation_checked_at: "2026-12-02"
-stats_as_of: "2026-12-02"
+fetched_at: "2026-12-03T08:08:18+08:00"
+documentation_checked_at: "2026-12-03"
+stats_as_of: "2026-12-03"
 snapshot_status: "live"
 category: ["Agent Skills", "Research", "Social Search"]
 topics: ["Agent-Skills", "Research", "Social-Media"]
@@ -73,6 +73,8 @@ TikTok/Instagram 的无 Key 回退依赖本机 `yt-dlp`，结果更少且没有�
 
 | 2026-12-02 | 10 | 757 | 78920 | 7146 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-02T08:05:46+08:00） |
 
+| 2026-12-03 | 10 | 693 | 79565 | 7268 | GitHub Today live snapshot（2026-12-03T08:08:18+08:00） |
+
 ## 相关主题
 [[Topics/Agent-Skills|Agent-Skills]] · [[Topics/Research|Research]] · [[Topics/Social-Media|Social-Media]]
 
@@ -103,6 +105,8 @@ TikTok/Instagram 的无 Key 回退依赖本机 `yt-dlp`，结果更少且没有�
 - [[Daily/2026/12/2026-12-01|2026-12-01]]
 
 - [[Daily/2026/12/2026-12-02|2026-12-02]]
+
+- [[Daily/2026/12/2026-12-03|2026-12-03]]
 
 ## GitHub 原始链接
 https://github.com/mvanhorn/last30days-skill
@@ -136,6 +140,8 @@ https://github.com/mvanhorn/last30days-skill
 - 资料核对（2026-11-27）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`aa8f48f89de2787778df09ac48b792f1dd4e169d`。
 
 - 资料核对（2026-12-02）：当前 README 仅新增乌克兰语入口，研究来源、Stop hook、本地保存和隐私边界未变。README blob SHA：`d4f80d70d522f3800777bc2e30ba420f9ba98ef1`。
+
+- 2026-12-03：重新读取当前官方 README（blob `3e6f52c2eb9152ab549c6faf926ed1fb8dbce9df`）；正文能力、用法、实例和局限与官方材料核对，保留既有详细说明并合并当天榜单事实。
 
 ## 官方资料复核（2026-11-23）
 - README：https://github.com/mvanhorn/last30days-skill/blob/HEAD/README.md

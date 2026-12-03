@@ -1,18 +1,18 @@
 ---
-stats_as_of: "2026-12-02"
-documentation_checked_at: "2026-12-02"
-fetched_at: "2026-12-02T08:05:46+08:00"
+stats_as_of: "2026-12-03"
+documentation_checked_at: "2026-12-03"
+fetched_at: "2026-12-03T08:08:18+08:00"
 type: github-project
 repo: "cursor/plugins"
 url: "https://github.com/cursor/plugins"
 first_seen: "2026-10-02"
-last_seen: "2026-12-02"
-trending_count: 19
+last_seen: "2026-12-03"
+trending_count: 20
 github_rank: 5
 language: "TypeScript"
-total_stars: 20845
-forks: 2478
-stars_today: 228
+total_stars: 21082
+forks: 2508
+stars_today: 232
 category: ["AI", "Developer-Tools", "Plugins"]
 tags: ["cursor", "plugins", "skills", "mcp"]
 topics: ["AI", "Developer-Tools", "Skills"]
@@ -78,6 +78,8 @@ Cursor 官方插件集合与市场清单，用统一 manifest 打包 Skills、Ru
 
 | 2026-12-02 | 5 | 228 | 20845 | 2478 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-02T08:05:46+08:00） |
 
+| 2026-12-03 | 5 | 232 | 21082 | 2508 | GitHub Today live snapshot（2026-12-03T08:08:18+08:00） |
+
 ## 相关主题
 [[Topics/AI|AI]] · [[Topics/Developer-Tools|Developer-Tools]] · [[Topics/Skills|Skills]]
 
@@ -114,6 +116,8 @@ Cursor 官方插件集合与市场清单，用统一 manifest 打包 Skills、Ru
 
 - [[Daily/2026/12/2026-12-02|2026-12-02]]
 
+- [[Daily/2026/12/2026-12-03|2026-12-03]]
+
 ## GitHub 原始链接
 https://github.com/cursor/plugins
 
@@ -146,6 +150,8 @@ https://github.com/cursor/plugins
 - 资料核对（2026-11-27）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`8447d807c64f80e90c39a68dbb12e0489dc43b86`。
 
 - 资料核对（2026-12-02）：官方目录新增 Reddit 与 lemlist，并收窄 Xero 条目的声明能力；正文继续强调逐插件审查账号、网络和写入权限。README blob SHA：`6ba8efc23fa875b9a4f7c580fda7018d4107dabf`。
+
+- 2026-12-03：重新读取当前官方 README（blob `6f4e3aa9779221237484f9a2547cbb9a27e1cfbd`）；正文能力、用法、实例和局限与官方材料核对，保留既有详细说明并合并当天榜单事实。
 
 ## 官方资料复核（2026-11-28）
 - README：https://github.com/cursor/plugins/blob/HEAD/README.md

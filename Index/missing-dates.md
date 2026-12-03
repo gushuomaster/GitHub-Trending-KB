@@ -4,6 +4,8 @@
 
 ## 本次已修复
 
+- 2026-12-03：16 项 08:08:18 实时快照、日报、项目卡链接、JSONL 与 Dashboard 按同一次 GitHub Trending Any / Any / Today 页面采集完成候选验收；更新 16 张既有项目卡，无新增或路径迁移。重新读取全部 16 个项目的当前官方 README；将 Claude-BugHunter 的逐项引用与审计证据数量由 608 更新为 633，并记录 7 个 README blob 版本变化。历史 2026-09-09 至 2026-12-02 共 85 份日报仅检查，未改动；发现 2026-10-26 与 2026-11-05 存在上述历史内容质量问题。
+
 - 2026-12-02：16 项 08:05:46 实时快照、日报、项目卡链接、JSONL 与 Dashboard 已按同一次 GitHub Trending Any / Any / Today 页面采集完成候选验收；更新 16 张既有项目卡。重新读取全部 16 个项目的当前官方 README，按当前资料将 diagram-design 从 52 更新为 54 种图型，补充 stitch-skills 的 16 个技能、3 个插件包与 MCP 密钥边界，并记录 Cursor 插件目录变化。历史 2026-09-09 至 2026-12-01 共 84 份日报仅检查，未改动；全量复查候选包含 85 份日报与 1,183 条唯一 JSONL 记录。
 
 - 2026-12-01：16 项 08:11:31 实时快照、日报、项目卡链接、JSONL 与 Dashboard 已按同一次 GitHub Trending Any / Any / Today 页面采集完成候选验收；更新 16 张既有项目卡。重新读取全部 16 个项目的当前官方 README，按当前资料补充 diagram-design 的 CI/MCP 能力、last30days 的本地 Stop hook、app-store-compliance 的插件隐私声明，并移除 Firecrawl 已不再声明的 Alexandria 数量。历史 2026-09-09 至 2026-11-30 共 83 份日报仅检查，未改动；全量复查候选包含 84 份日报与 1,167 条唯一 JSONL 记录。

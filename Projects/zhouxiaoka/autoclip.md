@@ -1,22 +1,22 @@
 ---
-forks: 2881
-fetched_at: "2026-12-02T08:05:46+08:00"
-stats_as_of: "2026-12-02"
+forks: 2932
+fetched_at: "2026-12-03T08:08:18+08:00"
+stats_as_of: "2026-12-03"
 type: github-project
 repo: "zhouxiaoka/autoclip"
 url: "https://github.com/zhouxiaoka/autoclip"
 first_seen: "2026-09-22"
-last_seen: "2026-12-02"
-trending_count: 14
+last_seen: "2026-12-03"
+trending_count: 15
 github_rank: 16
-stars_today: 799
-total_stars: 20183
+stars_today: 790
+total_stars: 20961
 language: "Python"
 category: ["AI", "Video", "Creative Tools"]
 tags: ["video-ai", "clipping", "highlights", "python", "creator-tools"]
 topics: ["Video AI", "Content Creation", "Automation"]
 status: active
-documentation_checked_at: "2026-12-02"
+documentation_checked_at: "2026-12-03"
 snapshot_status: "live"
 ---
 # zhouxiaoka/autoclip
@@ -78,6 +78,8 @@ autoclip outputs PROJECT_ID --export-kits
 
 | 2026-12-02 | 16 | 799 | 20183 | 2881 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-02T08:05:46+08:00） |
 
+| 2026-12-03 | 16 | 790 | 20961 | 2932 | GitHub Today live snapshot（2026-12-03T08:08:18+08:00） |
+
 ## 相关主题
 [[Topics/Video AI|Video AI]] · [[Topics/Content Creation|Content Creation]] · [[Topics/Automation|Automation]]
 
@@ -105,6 +107,8 @@ autoclip outputs PROJECT_ID --export-kits
 
 - [[Daily/2026/12/2026-12-02|2026-12-02]]
 
+- [[Daily/2026/12/2026-12-03|2026-12-03]]
+
 ## GitHub 原始链接
 https://github.com/zhouxiaoka/autoclip
 
@@ -125,6 +129,8 @@ https://github.com/zhouxiaoka/autoclip
 - 资料核对（2026-11-27）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`0c346c00657e35f5e8db151a448c1ce94ccd0673`。
 
 - 资料核对（2026-12-02）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`53aaa07712accf8569851c5f8a099afd64d43860`。
+
+- 2026-12-03：重新读取当前官方 README（blob `3f7d7b5ec56ddce73e0072ed022cc8966697636a`）；正文能力、用法、实例和局限与官方材料核对，保留既有详细说明并合并当天榜单事实。
 
 ## 官方资料复核（2026-11-28）
 - README：https://github.com/zhouxiaoka/autoclip/blob/HEAD/README.md

@@ -3,19 +3,19 @@ type: github-project
 repo: HKUDS/CLI-Anything
 url: https://github.com/HKUDS/CLI-Anything
 first_seen: "2026-09-24"
-last_seen: "2026-12-02"
-trending_count: 21
+last_seen: "2026-12-03"
+trending_count: 22
 github_rank: 3
-stars_today: 618
-total_stars: 69415
-forks: 6525
+stars_today: 577
+total_stars: 69951
+forks: 6560
 language: "Python"
-fetched_at: "2026-12-02T08:05:46+08:00"
+fetched_at: "2026-12-03T08:08:18+08:00"
 category: [AI, Agent, Developer Tools]
 tags: [cli, agent-native, automation, python]
 topics: [Agent, Developer-Tools, Automation]
-documentation_checked_at: "2026-12-02"
-stats_as_of: "2026-12-02"
+documentation_checked_at: "2026-12-03"
+stats_as_of: "2026-12-03"
 status: active
 snapshot_status: "live"
 ---
@@ -81,6 +81,8 @@ cli-hub install blender
 
 | 2026-12-02 | 3 | 618 | 69415 | 6525 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-02T08:05:46+08:00） |
 
+| 2026-12-03 | 3 | 577 | 69951 | 6560 | GitHub Today live snapshot（2026-12-03T08:08:18+08:00） |
+
 ## 相关主题
 [[Topics/Agent|Agent]] · [[Topics/Developer-Tools|Developer-Tools]] · [[Topics/Automation|Automation]]
 
@@ -120,6 +122,8 @@ cli-hub install blender
 
 - [[Daily/2026/12/2026-12-02|2026-12-02]]
 
+- [[Daily/2026/12/2026-12-03|2026-12-03]]
+
 ## GitHub 原始链接
 https://github.com/HKUDS/CLI-Anything
 
@@ -144,6 +148,8 @@ https://github.com/HKUDS/CLI-Anything
 - 资料核对（2026-11-27）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`8a78b5420911eff5e7cc219bf1ecb2a12b562874`。
 
 - 资料核对（2026-12-02）：重新读取当前官方 README，能力、用法与限制已与正文核对；README blob SHA：`8a78b5420911eff5e7cc219bf1ecb2a12b562874`。
+
+- 2026-12-03：重新读取当前官方 README（blob `8a78b5420911eff5e7cc219bf1ecb2a12b562874`）；正文能力、用法、实例和局限与官方材料核对，保留既有详细说明并合并当天榜单事实。
 
 ## 官方资料复核（2026-11-28）
 - README：https://github.com/HKUDS/CLI-Anything/blob/HEAD/README.md
