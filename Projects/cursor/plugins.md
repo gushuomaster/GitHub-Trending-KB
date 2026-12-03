@@ -27,7 +27,7 @@ Cursor 官方插件集合与市场清单，用统一 manifest 打包 Skills、Ru
 - 在根级 `.cursor-plugin/marketplace.json` 集中登记市场内的插件。
 - 每个插件通过自己的 `.cursor-plugin/plugin.json` 描述名称、版本和组成。
 - 允许插件携带 Skills、Rules、`mcp.json`、README、变更记录和许可证。
-- 提供 create-plugin、cursor-sdk、orchestrate、teaching、continual-learning、thermos、Origin Apps、GitHub、Google Drive 与 Playwright 等插件条目；当前目录还新增 Reddit、lemlist，并把 Xero 集成收窄为读取发票、联系人、付款、银行交易和财务报表。
+- 提供 create-plugin、cursor-sdk、orchestrate、teaching、continual-learning、thermos、Origin Apps、GitHub、Google Drive 与 Playwright 等插件条目；当前目录还收录 Reddit、lemlist、Apero 及 Salesforce（Custom），并把 Xero 集成收窄为读取发票、联系人、付款、银行交易和财务报表。
 
 当前目录还收录大量第三方业务集成；其中部分插件可修改广告、财务、消息、订单或设备状态，使用前必须逐项确认账号权限和变更预览。
 
@@ -151,7 +151,7 @@ https://github.com/cursor/plugins
 
 - 资料核对（2026-12-02）：官方目录新增 Reddit 与 lemlist，并收窄 Xero 条目的声明能力；正文继续强调逐插件审查账号、网络和写入权限。README blob SHA：`6ba8efc23fa875b9a4f7c580fda7018d4107dabf`。
 
-- 2026-12-03：重新读取当前官方 README（blob `6f4e3aa9779221237484f9a2547cbb9a27e1cfbd`）；正文能力、用法、实例和局限与官方材料核对，保留既有详细说明并合并当天榜单事实。
+- 2026-12-03：下午重新读取当前官方 README（blob `0b440de72646fc5d27ebaa21b476822ef49b9fab`）；目录新增 Apero 插件，通过 `https://api.aperoreserve.com/mcp` 连接 Québec 餐厅预订平台，官方同时明确其认证元数据、动态客户端注册和工具列表尚未验证；Salesforce 条目标为 `Salesforce (Custom)`。正文保留晨间榜单事实，未改动排名、统计或 `fetched_at`。
 
 ## 官方资料复核（2026-11-28）
 - README：https://github.com/cursor/plugins/blob/HEAD/README.md
