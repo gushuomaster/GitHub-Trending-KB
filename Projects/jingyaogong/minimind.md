@@ -3,16 +3,16 @@ type: github-project
 repo: "jingyaogong/minimind"
 url: "https://github.com/jingyaogong/minimind"
 first_seen: "2026-11-18"
-last_seen: "2026-12-03"
-trending_count: 15
+last_seen: "2026-12-04"
+trending_count: 16
 language: "Python"
-total_stars: 74792
-forks: 9910
-stars_today: 557
+total_stars: 75272
+forks: 9974
+stars_today: 513
 github_rank: 4
-fetched_at: "2026-12-03T08:08:18+08:00"
-documentation_checked_at: "2026-12-03"
-stats_as_of: "2026-12-03"
+fetched_at: "2026-12-04T08:03:33+08:00"
+documentation_checked_at: "2026-12-04"
+stats_as_of: "2026-12-04"
 snapshot_status: "live"
 category: ["LLM Training", "Education", "Small Language Model"]
 topics: ["LLM", "Training", "PyTorch"]
@@ -75,6 +75,8 @@ python train_full_sft.py
 
 | 2026-12-03 | 4 | 557 | 74792 | 9910 | GitHub Today live snapshot（2026-12-03T08:08:18+08:00） |
 
+| 2026-12-04 | 4 | 513 | 75272 | 9974 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-04T08:03:33+08:00） |
+
 ## 相关主题
 [[Topics/LLM|LLM]] · [[Topics/Training|Training]] · [[Topics/PyTorch|PyTorch]]
 
@@ -103,6 +105,8 @@ python train_full_sft.py
 - [[Daily/2026/12/2026-12-02|2026-12-02]]
 
 - [[Daily/2026/12/2026-12-03|2026-12-03]]
+
+- [[Daily/2026/12/2026-12-04|2026-12-04]]
 
 ## GitHub 原始链接
 https://github.com/jingyaogong/minimind
@@ -148,6 +152,11 @@ https://github.com/jingyaogong/minimind
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
 
 ## 官方资料复核（2026-12-01）
+- README：https://github.com/jingyaogong/minimind/blob/HEAD/README.md
+- README blob SHA：`4855c40573426b85162b32f0652c427f8f237440`
+- 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+
+## 官方资料复核（2026-12-04）
 - README：https://github.com/jingyaogong/minimind/blob/HEAD/README.md
 - README blob SHA：`4855c40573426b85162b32f0652c427f8f237440`
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。

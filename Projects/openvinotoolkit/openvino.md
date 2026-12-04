@@ -1,18 +1,18 @@
 ---
-stats_as_of: "2026-12-03"
-documentation_checked_at: "2026-12-03"
-fetched_at: "2026-12-03T08:08:18+08:00"
+stats_as_of: "2026-12-04"
+documentation_checked_at: "2026-12-04"
+fetched_at: "2026-12-04T08:03:33+08:00"
 type: github-project
 repo: "openvinotoolkit/openvino"
 url: "https://github.com/openvinotoolkit/openvino"
 first_seen: "2026-11-19"
-last_seen: "2026-12-03"
-trending_count: 15
+last_seen: "2026-12-04"
+trending_count: 16
 github_rank: 8
 language: "C++"
-total_stars: 13607
-forks: 4040
-stars_today: 157
+total_stars: 13739
+forks: 4052
+stars_today: 126
 category: ["AI", "Inference"]
 tags: ["ai", "inference"]
 topics: ["AI", "Inference", "Developer-Tools"]
@@ -74,6 +74,8 @@ compiled = ov.Core().compile_model(model, "CPU")
 
 | 2026-12-03 | 8 | 157 | 13607 | 4040 | GitHub Today live snapshot（2026-12-03T08:08:18+08:00） |
 
+| 2026-12-04 | 8 | 126 | 13739 | 4052 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-04T08:03:33+08:00） |
+
 ## 相关主题
 [[Topics/AI|AI]] · [[Topics/Inference|Inference]] · [[Topics/Developer-Tools|Developer-Tools]]
 
@@ -102,6 +104,8 @@ compiled = ov.Core().compile_model(model, "CPU")
 - [[Daily/2026/12/2026-12-02|2026-12-02]]
 
 - [[Daily/2026/12/2026-12-03|2026-12-03]]
+
+- [[Daily/2026/12/2026-12-04|2026-12-04]]
 
 ## GitHub 原始链接
 https://github.com/openvinotoolkit/openvino
@@ -140,6 +144,11 @@ https://github.com/openvinotoolkit/openvino
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
 
 ## 官方资料复核（2026-12-01）
+- README：https://github.com/openvinotoolkit/openvino/blob/HEAD/README.md
+- README blob SHA：`7fa8d27f1e8f8e7d675aebc7a0a7c718c5b26d32`
+- 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+
+## 官方资料复核（2026-12-04）
 - README：https://github.com/openvinotoolkit/openvino/blob/HEAD/README.md
 - README blob SHA：`7fa8d27f1e8f8e7d675aebc7a0a7c718c5b26d32`
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。

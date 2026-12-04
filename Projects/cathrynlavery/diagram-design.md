@@ -3,14 +3,14 @@ type: github-project
 repo: cathrynlavery/diagram-design
 url: https://github.com/cathrynlavery/diagram-design
 first_seen: "2026-09-09"
-last_seen: "2026-12-03"
-trending_count: 25
+last_seen: "2026-12-04"
+trending_count: 26
 language: "HTML"
-total_stars: 77877
-forks: 5426
-stars_today: 809
+total_stars: 78558
+forks: 5463
+stars_today: 759
 github_rank: 9
-fetched_at: "2026-12-03T08:08:18+08:00"
+fetched_at: "2026-12-04T08:03:33+08:00"
 category:
 - AI
 - Developer-Tools
@@ -20,8 +20,8 @@ tags:
 topics:
 - AI
 - Developer-Tools
-documentation_checked_at: "2026-12-03"
-stats_as_of: "2026-12-03"
+documentation_checked_at: "2026-12-04"
+stats_as_of: "2026-12-04"
 snapshot_status: "live"
 ---
 
@@ -94,6 +94,8 @@ codex plugin add diagram-design@diagram-design
 
 | 2026-12-03 | 9 | 809 | 77877 | 5426 | GitHub Today live snapshot（2026-12-03T08:08:18+08:00） |
 
+| 2026-12-04 | 9 | 759 | 78558 | 5463 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-04T08:03:33+08:00） |
+
 ## 相关主题
 [[Topics/AI|AI]] · [[Topics/Developer-Tools|Developer-Tools]]
 
@@ -133,6 +135,8 @@ codex plugin add diagram-design@diagram-design
 - [[Daily/2026/12/2026-12-02|2026-12-02]]
 
 - [[Daily/2026/12/2026-12-03|2026-12-03]]
+
+- [[Daily/2026/12/2026-12-04|2026-12-04]]
 
 ## GitHub 原始链接
 https://github.com/cathrynlavery/diagram-design
@@ -178,3 +182,8 @@ https://github.com/cathrynlavery/diagram-design
 - README：https://github.com/cathrynlavery/diagram-design/blob/HEAD/README.md
 - README blob SHA：`517557614e36d46bba9d8ea9739b6f70d11e950e`
 - 重新读取当前官方 README；补充可复用 CI 几何检查和本地 MCP 检查/渲染/导出能力，并写明 Python、Playwright、Chromium 与字体网络边界；保留既有详细说明。
+
+## 官方资料复核（2026-12-04）
+- README：https://github.com/cathrynlavery/diagram-design/blob/HEAD/README.md
+- README blob SHA：`38e482f8d0d22d3066a5f10ad632ef33536ef5af`
+- 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。

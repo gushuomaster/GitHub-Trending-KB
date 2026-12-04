@@ -3,16 +3,16 @@ type: github-project
 repo: "XiaoYouChR/Ghost-Downloader-3"
 url: "https://github.com/XiaoYouChR/Ghost-Downloader-3"
 first_seen: "2026-11-20"
-last_seen: "2026-12-03"
-trending_count: 14
+last_seen: "2026-12-04"
+trending_count: 15
 language: "Python"
-total_stars: 23504
-forks: 1651
-stars_today: 771
+total_stars: 24248
+forks: 1714
+stars_today: 833
 github_rank: 15
-fetched_at: "2026-12-03T08:08:18+08:00"
-documentation_checked_at: "2026-12-03"
-stats_as_of: "2026-12-03"
+fetched_at: "2026-12-04T08:03:33+08:00"
+documentation_checked_at: "2026-12-04"
+stats_as_of: "2026-12-04"
 snapshot_status: "live"
 category: ["Downloader", "Media"]
 topics: ["Downloader", "Media", "Desktop"]
@@ -72,6 +72,8 @@ ghd add "https://example.com/a.torrent" --select 0,3 -o ./downloads
 
 | 2026-12-03 | 15 | 771 | 23504 | 1651 | GitHub Today live snapshot（2026-12-03T08:08:18+08:00） |
 
+| 2026-12-04 | 15 | 833 | 24248 | 1714 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-04T08:03:33+08:00） |
+
 ## 相关主题
 [[Topics/Downloader|Downloader]] · [[Topics/Media|Media]] · [[Topics/Desktop|Desktop]]
 
@@ -98,6 +100,8 @@ ghd add "https://example.com/a.torrent" --select 0,3 -o ./downloads
 - [[Daily/2026/12/2026-12-02|2026-12-02]]
 
 - [[Daily/2026/12/2026-12-03|2026-12-03]]
+
+- [[Daily/2026/12/2026-12-04|2026-12-04]]
 
 ## GitHub 原始链接
 https://github.com/XiaoYouChR/Ghost-Downloader-3
@@ -137,4 +141,9 @@ https://github.com/XiaoYouChR/Ghost-Downloader-3
 ## 官方资料复核（2026-12-01）
 - README：https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/HEAD/README.md
 - README blob SHA：`436c735283ff0aded4c058efdcf0c4c5cc92b795`
+- 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+
+## 官方资料复核（2026-12-04）
+- README：https://github.com/XiaoYouChR/Ghost-Downloader-3/blob/HEAD/README.md
+- README blob SHA：`a62149d2b95f279a16859a809603d6b0aa1772b4`
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。

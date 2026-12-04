@@ -3,16 +3,16 @@ type: github-project
 repo: "mvanhorn/last30days-skill"
 url: "https://github.com/mvanhorn/last30days-skill"
 first_seen: "2026-11-17"
-last_seen: "2026-12-03"
-trending_count: 17
+last_seen: "2026-12-04"
+trending_count: 18
 language: "Python"
-total_stars: 79565
-forks: 7268
-stars_today: 693
+total_stars: 80210
+forks: 7388
+stars_today: 689
 github_rank: 10
-fetched_at: "2026-12-03T08:08:18+08:00"
-documentation_checked_at: "2026-12-03"
-stats_as_of: "2026-12-03"
+fetched_at: "2026-12-04T08:03:33+08:00"
+documentation_checked_at: "2026-12-04"
+stats_as_of: "2026-12-04"
 snapshot_status: "live"
 category: ["Agent Skills", "Research", "Social Search"]
 topics: ["Agent-Skills", "Research", "Social-Media"]
@@ -75,6 +75,8 @@ TikTok/Instagram 的无 Key 回退依赖本机 `yt-dlp`，结果更少且没有�
 
 | 2026-12-03 | 10 | 693 | 79565 | 7268 | GitHub Today live snapshot（2026-12-03T08:08:18+08:00） |
 
+| 2026-12-04 | 10 | 689 | 80210 | 7388 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-04T08:03:33+08:00） |
+
 ## 相关主题
 [[Topics/Agent-Skills|Agent-Skills]] · [[Topics/Research|Research]] · [[Topics/Social-Media|Social-Media]]
 
@@ -107,6 +109,8 @@ TikTok/Instagram 的无 Key 回退依赖本机 `yt-dlp`，结果更少且没有�
 - [[Daily/2026/12/2026-12-02|2026-12-02]]
 
 - [[Daily/2026/12/2026-12-03|2026-12-03]]
+
+- [[Daily/2026/12/2026-12-04|2026-12-04]]
 
 ## GitHub 原始链接
 https://github.com/mvanhorn/last30days-skill
@@ -168,3 +172,8 @@ https://github.com/mvanhorn/last30days-skill
 - README：https://github.com/mvanhorn/last30days-skill/blob/HEAD/README.md
 - README blob SHA：`b70a362403f9653a8c8d760a54b35b413f5048dd`
 - 重新读取当前官方 README；补充 Claude Code Stop hook 的本地简报捕获、关闭开关和其他宿主需显式安装 hook 的边界。
+
+## 官方资料复核（2026-12-04）
+- README：https://github.com/mvanhorn/last30days-skill/blob/HEAD/README.md
+- README blob SHA：`3e6f52c2eb9152ab549c6faf926ed1fb8dbce9df`
+- 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。

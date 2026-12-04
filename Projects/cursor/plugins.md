@@ -1,18 +1,18 @@
 ---
-stats_as_of: "2026-12-03"
-documentation_checked_at: "2026-12-03"
-fetched_at: "2026-12-03T08:08:18+08:00"
+stats_as_of: "2026-12-04"
+documentation_checked_at: "2026-12-04"
+fetched_at: "2026-12-04T08:03:33+08:00"
 type: github-project
 repo: "cursor/plugins"
 url: "https://github.com/cursor/plugins"
 first_seen: "2026-10-02"
-last_seen: "2026-12-03"
-trending_count: 20
+last_seen: "2026-12-04"
+trending_count: 21
 github_rank: 5
 language: "TypeScript"
-total_stars: 21082
-forks: 2508
-stars_today: 232
+total_stars: 21365
+forks: 2532
+stars_today: 290
 category: ["AI", "Developer-Tools", "Plugins"]
 tags: ["cursor", "plugins", "skills", "mcp"]
 topics: ["AI", "Developer-Tools", "Skills"]
@@ -27,7 +27,7 @@ Cursor 官方插件集合与市场清单，用统一 manifest 打包 Skills、Ru
 - 在根级 `.cursor-plugin/marketplace.json` 集中登记市场内的插件。
 - 每个插件通过自己的 `.cursor-plugin/plugin.json` 描述名称、版本和组成。
 - 允许插件携带 Skills、Rules、`mcp.json`、README、变更记录和许可证。
-- 提供 create-plugin、cursor-sdk、orchestrate、teaching、continual-learning、thermos、Origin Apps、GitHub、Google Drive 与 Playwright 等插件条目；当前目录还收录 Reddit、lemlist、Apero 及 Salesforce（Custom），并把 Xero 集成收窄为读取发票、联系人、付款、银行交易和财务报表。
+- 提供 create-plugin、cursor-sdk、orchestrate、teaching、continual-learning、thermos、Origin Apps、GitHub、Google Drive 与 Playwright 等插件条目；当前目录包含 BILL 财务/法务与 Publer 社媒发布集成，还收录 Reddit、lemlist、Apero 及 Salesforce（Custom），并把 Xero 集成收窄为读取发票、联系人、付款、银行交易和财务报表。
 
 当前目录还收录大量第三方业务集成；其中部分插件可修改广告、财务、消息、订单或设备状态，使用前必须逐项确认账号权限和变更预览。
 
@@ -80,6 +80,8 @@ Cursor 官方插件集合与市场清单，用统一 manifest 打包 Skills、Ru
 
 | 2026-12-03 | 5 | 232 | 21082 | 2508 | GitHub Today live snapshot（2026-12-03T08:08:18+08:00） |
 
+| 2026-12-04 | 5 | 290 | 21365 | 2532 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-04T08:03:33+08:00） |
+
 ## 相关主题
 [[Topics/AI|AI]] · [[Topics/Developer-Tools|Developer-Tools]] · [[Topics/Skills|Skills]]
 
@@ -117,6 +119,8 @@ Cursor 官方插件集合与市场清单，用统一 manifest 打包 Skills、Ru
 - [[Daily/2026/12/2026-12-02|2026-12-02]]
 
 - [[Daily/2026/12/2026-12-03|2026-12-03]]
+
+- [[Daily/2026/12/2026-12-04|2026-12-04]]
 
 ## GitHub 原始链接
 https://github.com/cursor/plugins
@@ -172,3 +176,8 @@ https://github.com/cursor/plugins
 - README：https://github.com/cursor/plugins/blob/HEAD/README.md
 - README blob SHA：`8a43206eee5285fd798a3011cd767e9c18a36c2a`
 - 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
+
+## 官方资料复核（2026-12-04）
+- README：https://github.com/cursor/plugins/blob/HEAD/README.md
+- README blob SHA：`6614a4ac7e6b9c27adf5f5ad254b40a9518b6663`
+- 重新读取当前官方 README；目录新增 BILL 财务/法务与 Publer 社媒发布集成，已补入能力清单；保留既有详细说明并合并当天榜单事实。

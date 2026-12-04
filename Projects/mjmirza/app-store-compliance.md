@@ -3,16 +3,16 @@ type: github-project
 repo: "mjmirza/app-store-compliance"
 url: "https://github.com/mjmirza/app-store-compliance"
 first_seen: "2026-11-20"
-last_seen: "2026-12-03"
-trending_count: 14
+last_seen: "2026-12-04"
+trending_count: 15
 language: "Shell"
-total_stars: 10590
-forks: 879
-stars_today: 396
+total_stars: 10949
+forks: 890
+stars_today: 402
 github_rank: 12
-fetched_at: "2026-12-03T08:08:18+08:00"
-documentation_checked_at: "2026-12-03"
-stats_as_of: "2026-12-03"
+fetched_at: "2026-12-04T08:03:33+08:00"
+documentation_checked_at: "2026-12-04"
+stats_as_of: "2026-12-04"
 snapshot_status: "live"
 category: ["Mobile", "Compliance"]
 topics: ["Mobile", "Compliance", "Developer-Tools"]
@@ -72,6 +72,8 @@ bash ~/repositories/app-store-compliance/agent-os/hooks/app-store-compliance-gua
 
 | 2026-12-03 | 12 | 396 | 10590 | 879 | GitHub Today live snapshot（2026-12-03T08:08:18+08:00） |
 
+| 2026-12-04 | 12 | 402 | 10949 | 890 | 仓库实时快照（GitHub Trending Any / Any / Today；采集时间 2026-12-04T08:03:33+08:00） |
+
 ## 相关主题
 [[Topics/Mobile|Mobile]] · [[Topics/Compliance|Compliance]] · [[Topics/Developer-Tools|Developer-Tools]]
 
@@ -98,6 +100,8 @@ bash ~/repositories/app-store-compliance/agent-os/hooks/app-store-compliance-gua
 - [[Daily/2026/12/2026-12-02|2026-12-02]]
 
 - [[Daily/2026/12/2026-12-03|2026-12-03]]
+
+- [[Daily/2026/12/2026-12-04|2026-12-04]]
 
 ## GitHub 原始链接
 https://github.com/mjmirza/app-store-compliance
@@ -147,3 +151,8 @@ https://github.com/mjmirza/app-store-compliance
 - README：https://github.com/mjmirza/app-store-compliance/blob/HEAD/README.md
 - README blob SHA：`4881660db9df85063925c258abbe1b5337e58061`
 - 重新读取当前官方 README；补充官方插件隐私说明中的不收集、不发送、不存储声明，同时保留宿主日志与扫描输出的实际数据管理边界。
+
+## 官方资料复核（2026-12-04）
+- README：https://github.com/mjmirza/app-store-compliance/blob/HEAD/README.md
+- README blob SHA：`4881660db9df85063925c258abbe1b5337e58061`
+- 重新读取当前官方 README；正文能力、用法、实例和局限与官方材料核对，本次保留既有详细说明并仅合并当天榜单事实。
