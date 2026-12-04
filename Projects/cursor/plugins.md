@@ -27,7 +27,7 @@ Cursor 官方插件集合与市场清单，用统一 manifest 打包 Skills、Ru
 - 在根级 `.cursor-plugin/marketplace.json` 集中登记市场内的插件。
 - 每个插件通过自己的 `.cursor-plugin/plugin.json` 描述名称、版本和组成。
 - 允许插件携带 Skills、Rules、`mcp.json`、README、变更记录和许可证。
-- 提供 create-plugin、cursor-sdk、orchestrate、teaching、continual-learning、thermos、Origin Apps、GitHub、Google Drive 与 Playwright 等插件条目；当前目录包含 BILL 财务/法务与 Publer 社媒发布集成，还收录 Reddit、lemlist、Apero 及 Salesforce（Custom），并把 Xero 集成收窄为读取发票、联系人、付款、银行交易和财务报表。
+- 提供 create-plugin、cursor-sdk、orchestrate、teaching、continual-learning、thermos、Origin Apps、GitHub、Google Drive 与 Playwright 等插件条目；当前目录包含 BILL 财务/法务与 Publer 社媒发布集成，还收录 Reddit、lemlist、Apero、Artlist 及 Salesforce（Custom），并把 Xero 集成收窄为读取发票、联系人、付款、银行交易和财务报表。
 
 当前目录还收录大量第三方业务集成；其中部分插件可修改广告、财务、消息、订单或设备状态，使用前必须逐项确认账号权限和变更预览。
 
@@ -46,7 +46,7 @@ Cursor 官方插件集合与市场清单，用统一 manifest 打包 Skills、Ru
 维护 Cursor 工作流的开发者、为团队分发 Skills/Rules/MCP 集成的平台工程师，以及需要审查插件构成和权限的安全人员。
 
 ## 局限 / 注意点
-仓库内容和插件目录会快速变化；第三方连接通常需要额外账号、凭据与授权。进入官方市场集合不代表每个插件都由 Cursor 编写或适合直接信任，安装前仍应逐项审查代码、网络访问和密钥范围。
+仓库内容和插件目录会快速变化；第三方连接通常需要额外账号、凭据与授权。Artlist 需要账号，图片、视频、音乐和配音生成会消耗 Artlist AI credits；Apero 的认证元数据、动态客户端注册和工具列表仍未由其插件作者验证。进入官方市场集合不代表每个插件都由 Cursor 编写或适合直接信任，安装前仍应逐项审查代码、网络访问和密钥范围。
 
 ## Trending 历史
 
@@ -179,5 +179,5 @@ https://github.com/cursor/plugins
 
 ## 官方资料复核（2026-12-04）
 - README：https://github.com/cursor/plugins/blob/HEAD/README.md
-- README blob SHA：`6614a4ac7e6b9c27adf5f5ad254b40a9518b6663`
-- 重新读取当前官方 README；目录新增 BILL 财务/法务与 Publer 社媒发布集成，已补入能力清单；保留既有详细说明并合并当天榜单事实。
+- README blob SHA：`96925ce046ced30b3be80febdc749329cf4d54c5`
+- 下午重新读取当前官方 README；在晨间 BILL 与 Publer 变更之后，目录又新增 Artlist 托管 MCP，可从提示词或参考图生成图片、短视频、音乐和配音，并检索授权音乐与音效。官方插件说明要求 Artlist 账号，生成操作消耗 AI credits；正文保留晨间榜单事实，未改动排名、统计或 `fetched_at`。
