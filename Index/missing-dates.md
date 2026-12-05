@@ -1,5 +1,14 @@
 # GitHub Trending 缺档与质量记录
 
+## 2026-12-05 本次检查进度
+
+- **文件状态：** `Daily/2026/12/2026-12-05.md` 不存在；当前 main 最新日报为 `2026-12-04.md`。递归 Git Tree 显示 2026-09-09 至 2026-12-04 共 87 个连续日报文件，期间无日期路径缺口。
+- **当天来源检查：** 已读取 GitHub Trending 官方 Today 页面（Spoken Language Any、Language Any、Date range Today）。页面当前可见 11 个仓库，顺序为 `mattpocock/skills`、`bitcoin/bitcoin`、`thesysdev/openui`、`andrewyng/openworker`、`Universidade-Livre/ciencia-da-computacao`、`ravindu644/Droidspaces-OSS`、`BitterSecurity/Decepticon`、`Infisical/infisical`、`cursor/plugins`、`ChromeDevTools/chrome-devtools-mcp`、`TauricResearch/TradingAgents`。本次尚未将其写成日报：11 个项目的逐项正文、项目卡合并、历史索引及完整验收尚未完成，不能把“发现榜单”记作“修复完成”。
+- **已核验的最近有效日期：** 2026-12-04 日报 16 项与 JSONL 当日 16 条记录的仓库顺序一致；JSONL 全文件 1,215 行，未发现重复 date + repo。Dashboard 指向 2026-12-04，作为当前最新有效日报没有倒退问题。
+- **待办：** 先完成 2026-12-05 全部 11 个项目的官方资料研究、日报和项目卡（复用已有卡或新增）、JSONL 当日记录、Dashboard 更新及远端验收；之后继续对 2026-09-09 至 2026-12-04 的日报正文、项目卡历史、路径/引用和索引做逐项语义复查。本轮未完成该历史语义复查。
+- **来源边界：** 官方页面本次读取时间为 2026-12-05 14:19（Asia/Shanghai）；该时间仅表示本次页面读取，不证明计划中的 08:00 快照。页面未提供可独立核验的 `fetched_at` 字段；当天数值只可采用本次同页可见数据，不得回填到历史日期。
+
+
 截至 2026-12-04，2026-09-09 至 2026-12-03 的 86 份历史 Daily 日期路径连续，没有文件缺失；基本完整性、项目卡链接、JSONL 唯一性与 Dashboard 查询均已复核。清单来自本次对 GitHub `main` 的重新审核；本次未修改昨天及更早日期。
 
 ## 本次已修复
